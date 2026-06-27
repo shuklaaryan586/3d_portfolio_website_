@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Aryan Shukla — Creative Developer</title>
+<meta name="description" content="3D interactive portfolio of Arya Shukla, creative developer." />
+<link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+
+  <canvas id="bg"></canvas>
+
+  <div id="loader">
+    <div id="loader-num">0</div>
+    <div id="loader-label">calibrating scene</div>
+  </div>
+
+  <nav id="nav">
+    <span class="logo">AS<span class="dot">.</span></span>
+    <ul>
+      <li><a href="#about" data-nav>about</a></li>
+      <li><a href="#work" data-nav>work</a></li>
+      <li><a href="#skills" data-nav>skills</a></li>
+      <li><a href="#contact" data-nav>contact</a></li>
+    </ul>
+    <button id="nav-toggle" aria-label="toggle menu">☰</button>
+  </nav>
+
+  <main>
+    <section id="hero">
+      <p class="eyebrow">creative developer / 3d &amp; web</p>
+      <h1>I build interfaces<br/>that feel like <span class="accent">places.</span></h1>
+      <p class="hero-sub">Aryan Shukla — blending WebGL, motion and design systems into experiences worth lingering in.</p>
+      <a href="#work" class="cta">See the work ↓</a>
+      <div class="scroll-hint">scroll to explore the scene</div>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">01 — about</h2>
+      <div class="about-grid">
+        <p class="about-text">
+          I'm a developer who treats the browser like a stage. For the last two years
+          I've shipped product UI by day and broken WebGL shaders for fun by night —
+          eventually that fun became the day job. I care about the 40ms between a click
+          and a response just as much as the layout grid underneath it.
+        </p>
+        <ul class="about-stats">
+          <li><strong>1+</strong><span>years building for the web</span></li>
+          <li><strong>5+</strong><span>shipped products &amp; sites</span></li>
+          <li><strong>2</strong><span>open-source contributions</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="work">
+      <h2 class="section-title">02 — selected work</h2>
+      <div class="project-list">
+
+        <article class="project" data-index="01">
+          <div class="project-info">
+            <span class="project-index">01</span>
+            <h3>EventSphere</h3>
+            <p>3d Portfolio Website.</p>
+            <div class="tags"><span>Three.js</span><span>GLSL</span><span>React</span></div>
+          </div>
+          <a href="#" class="project-link" target="_blank" rel="noopener">view case study →</a>
+        </article>
+
+        <article class="project" data-index="02">
+          <div class="project-info">
+            <span class="project-index">02</span>
+            <h3>AI-powered customer support chatbot</h3>
+            <p>E-commerce flagship site with scroll-driven 3D product configurator.</p>
+            <div class="tags"><span>WebGL</span><span>Next.js</span><span>GSAP</span></div>
+          </div>
+          <a href="#" class="project-link" target="_blank" rel="noopener">view case study →</a>
+        </article>
+
+        <article class="project" data-index="03">
+          <div class="project-info">
+            <span class="project-index">03</span>
+            <h3>Field Notes</h3>
+            <p>Data visualization dashboard turning climate datasets into walkable 3D terrain.</p>
+            <div class="tags"><span>D3.js</span><span>Three.js</span><span>Python</span></div>
+          </div>
+          <a href="#" class="project-link" target="_blank" rel="noopener">view case study →</a>
+        </article>
+
+        <article class="project" data-index="04">
+          <div class="project-info">
+            <span class="project-index">04</span>
+            <h3>Weather App</h3>
+            <p>Variable-font specimen site with physics-based type interactions.</p>
+            <div class="tags"><span>Matter.js</span><span>Vite</span><span>CSS</span></div>
+          </div>
+          <a href="#" class="project-link" target="_blank" rel="noopener">view case study →</a>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2 class="section-title">03 — toolkit</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h4>3D / Graphics</h4>
+          <p>Three.js · WebGL · GLSL Shaders · Blender</p>
+        </div>
+        <div class="skill-group">
+          <h4>Frontend</h4>
+          <p>React · Next.js · TypeScript · GSAP</p>
+        </div>
+        <div class="skill-group">
+          <h4>Tooling</h4>
+          <p>Vite · Git · Figma · Node.js</p>
+        </div>
+        <div class="skill-group">
+          <h4>Other</h4>
+          <p>Design Systems · Accessibility · Performance</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">04 — contact</h2>
+      <h3 class="contact-big">Let's build<br/>something that <span class="accent">moves.</span></h3>
+      <a href="mailto:hello@aryanshukla.dev" class="contact-email">hello@aryanshukla.dev</a>
+      <div class="socials">
+        <a href="#" target="_blank" rel="noopener">GitHub</a>
+        <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="#" target="_blank" rel="noopener">Twitter / X</a>
+      </div>
+      <p class="footer-note">© 2026 Aryan Shukla. Built with Three.js.</p>
+    </section>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
